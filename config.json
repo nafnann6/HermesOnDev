@@ -1,0 +1,9 @@
+{
+  "showChatGPTLogin": true,
+  "defaultProvider": "hermes",
+  "autoUpdate": true,
+  "plugins": {
+    "login-kit": { "enabled": true },
+    "play-review": { "enabled": true }
+  }
+}
